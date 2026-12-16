@@ -23,4 +23,4 @@
 
 ---
 
-**Автор:** Егор Гаврилов (`oldzoomer`) — [oldzoomer.ru](https://oldzoomer.ru) | [GitHub](https://github.com) | `work@oldzoomer.ru`
+**Автор:** Егор Гаврилов (`oldzoomer`) — [oldzoomer.ru](https://oldzoomer.ru) | [GitHub](https://github.com/oldzoomer-ru) | `work@oldzoomer.ru`
